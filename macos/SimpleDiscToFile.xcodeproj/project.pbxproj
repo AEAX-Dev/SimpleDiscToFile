@@ -1,0 +1,704 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D00000010000000000000001 /* CDReaderBridge.h in Headers */ = {isa = PBXBuildFile; fileRef = A00000030000000000000006 /* CDReaderBridge.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D00000010000000000000002 /* CDReaderBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000005 /* CDReaderBridge.m */; };
+		D00000010000000000000003 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000030000000000000008 /* IOKit.framework */; };
+		D00000010000000000000004 /* CoreFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000030000000000000009 /* CoreFoundation.framework */; };
+		D00000010000000000000005 /* SimpleDiscToFileApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000003 /* SimpleDiscToFileApp.swift */; };
+		D00000010000000000000006 /* CDReaderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000004 /* CDReaderViewModel.swift */; };
+		D00000010000000000000007 /* CDReaderBridge.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000030000000000000002 /* CDReaderBridge.framework */; };
+		D00000010000000000000008 /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A0000003000000000000000A /* AudioToolbox.framework */; };
+		D00000010000000000000009 /* CDReaderBridge.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = A00000030000000000000002 /* CDReaderBridge.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		D0000001000000000000000A /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000030000000000000008 /* IOKit.framework */; };
+		D0000001000000000000000B /* CoreFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000030000000000000009 /* CoreFoundation.framework */; };
+		D0000001000000000000000D /* AudioTrackEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000003000000000000000C /* AudioTrackEncoder.swift */; };
+		D0000001000000000000000E /* WAVEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000003000000000000000D /* WAVEncoder.swift */; };
+		D0000001000000000000000F /* ALACEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000003000000000000000E /* ALACEncoder.swift */; };
+		D00000010000000000000010 /* FLACEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000003000000000000000F /* FLACEncoder.swift */; };
+		D00000010000000000000011 /* FLACSimpleEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000010 /* FLACSimpleEncoder.swift */; };
+		D00000010000000000000012 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000011 /* Assets.xcassets */; };
+		D00000010000000000000013 /* CDReaderEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000012 /* CDReaderEngine.swift */; };
+		D00000010000000000000015 /* DriveLogText.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000014 /* DriveLogText.swift */; };
+		D00000010000000000000016 /* AppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000015 /* AppLanguage.swift */; };
+		D00000010000000000000017 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000016 /* Localizable.xcstrings */; };
+		D00000010000000000000021 /* CDReaderEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000021 /* CDReaderEngineTests.swift */; };
+		D00000010000000000000022 /* DiscScanTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000022 /* DiscScanTests.swift */; };
+		D00000010000000000000023 /* DriveLogTextTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000023 /* DriveLogTextTests.swift */; };
+		D00000010000000000000024 /* EjectTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000024 /* EjectTests.swift */; };
+		D00000010000000000000025 /* ExclusiveAccessTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000025 /* ExclusiveAccessTests.swift */; };
+		D00000010000000000000026 /* FLACSimpleEncoderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000026 /* FLACSimpleEncoderTests.swift */; };
+		D00000010000000000000027 /* IndexFinderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000027 /* IndexFinderTests.swift */; };
+		D00000010000000000000028 /* OpenDriveTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000028 /* OpenDriveTests.swift */; };
+		D00000010000000000000029 /* OpticalDriveTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000030000000000000029 /* OpticalDriveTests.swift */; };
+		D0000001000000000000002A /* PregapAnalysisTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000003000000000000002A /* PregapAnalysisTests.swift */; };
+		D0000001000000000000002B /* PregapScanTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000003000000000000002B /* PregapScanTests.swift */; };
+		D0000001000000000000002C /* RipPlannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000003000000000000002C /* RipPlannerTests.swift */; };
+		D0000001000000000000002D /* RipTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000003000000000000002D /* RipTests.swift */; };
+		D0000001000000000000002E /* CDReaderBridge.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000030000000000000002 /* CDReaderBridge.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B00000020000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B00000010000000000000002;
+			remoteInfo = CDReaderBridge;
+		};
+		B00000020000000000000002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B00000010000000000000001;
+			remoteInfo = SimpleDiscToFile;
+		};
+		B00000020000000000000003 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B00000010000000000000002;
+			remoteInfo = CDReaderBridge;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C00000050000000000000001 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				D00000010000000000000009 /* CDReaderBridge.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A00000030000000000000001 /* SimpleDiscToFile.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SimpleDiscToFile.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000030000000000000002 /* CDReaderBridge.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = CDReaderBridge.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000030000000000000003 /* SimpleDiscToFileApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimpleDiscToFileApp.swift; sourceTree = "<group>"; };
+		A00000030000000000000004 /* CDReaderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDReaderViewModel.swift; sourceTree = "<group>"; };
+		A00000030000000000000005 /* CDReaderBridge.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CDReaderBridge.m; sourceTree = "<group>"; };
+		A00000030000000000000006 /* CDReaderBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CDReaderBridge.h; sourceTree = "<group>"; };
+		A00000030000000000000008 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+		A00000030000000000000009 /* CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreFoundation.framework; path = System/Library/Frameworks/CoreFoundation.framework; sourceTree = SDKROOT; };
+		A0000003000000000000000A /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		A0000003000000000000000C /* AudioTrackEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioTrackEncoder.swift; sourceTree = "<group>"; };
+		A0000003000000000000000D /* WAVEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WAVEncoder.swift; sourceTree = "<group>"; };
+		A0000003000000000000000E /* ALACEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ALACEncoder.swift; sourceTree = "<group>"; };
+		A0000003000000000000000F /* FLACEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FLACEncoder.swift; sourceTree = "<group>"; };
+		A00000030000000000000010 /* FLACSimpleEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FLACSimpleEncoder.swift; sourceTree = "<group>"; };
+		A00000030000000000000011 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A00000030000000000000012 /* CDReaderEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDReaderEngine.swift; sourceTree = "<group>"; };
+		A00000030000000000000014 /* DriveLogText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriveLogText.swift; sourceTree = "<group>"; };
+		A00000030000000000000015 /* AppLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLanguage.swift; sourceTree = "<group>"; };
+		A00000030000000000000016 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		A00000030000000000000020 /* SimpleDiscToFileTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SimpleDiscToFileTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000030000000000000021 /* CDReaderEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDReaderEngineTests.swift; sourceTree = "<group>"; };
+		A00000030000000000000022 /* DiscScanTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscScanTests.swift; sourceTree = "<group>"; };
+		A00000030000000000000023 /* DriveLogTextTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriveLogTextTests.swift; sourceTree = "<group>"; };
+		A00000030000000000000024 /* EjectTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EjectTests.swift; sourceTree = "<group>"; };
+		A00000030000000000000025 /* ExclusiveAccessTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExclusiveAccessTests.swift; sourceTree = "<group>"; };
+		A00000030000000000000026 /* FLACSimpleEncoderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FLACSimpleEncoderTests.swift; sourceTree = "<group>"; };
+		A00000030000000000000027 /* IndexFinderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IndexFinderTests.swift; sourceTree = "<group>"; };
+		A00000030000000000000028 /* OpenDriveTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenDriveTests.swift; sourceTree = "<group>"; };
+		A00000030000000000000029 /* OpticalDriveTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticalDriveTests.swift; sourceTree = "<group>"; };
+		A0000003000000000000002A /* PregapAnalysisTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PregapAnalysisTests.swift; sourceTree = "<group>"; };
+		A0000003000000000000002B /* PregapScanTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PregapScanTests.swift; sourceTree = "<group>"; };
+		A0000003000000000000002C /* RipPlannerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RipPlannerTests.swift; sourceTree = "<group>"; };
+		A0000003000000000000002D /* RipTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RipTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C00000030000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D00000010000000000000003 /* IOKit.framework in Frameworks */,
+				D00000010000000000000004 /* CoreFoundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C00000030000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D00000010000000000000007 /* CDReaderBridge.framework in Frameworks */,
+				D00000010000000000000008 /* AudioToolbox.framework in Frameworks */,
+				D0000001000000000000000A /* IOKit.framework in Frameworks */,
+				D0000001000000000000000B /* CoreFoundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C00000030000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D0000001000000000000002E /* CDReaderBridge.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000020000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A00000030000000000000003 /* SimpleDiscToFileApp.swift */,
+				A00000030000000000000004 /* CDReaderViewModel.swift */,
+				A00000030000000000000012 /* CDReaderEngine.swift */,
+				A00000030000000000000014 /* DriveLogText.swift */,
+				A00000030000000000000015 /* AppLanguage.swift */,
+				A00000020000000000000008 /* Encoders */,
+				A00000030000000000000011 /* Assets.xcassets */,
+				A00000030000000000000016 /* Localizable.xcstrings */,
+				A00000020000000000000004 /* CDReaderBridge */,
+				A0000002000000000000000A /* SimpleDiscToFileTests */,
+				A00000020000000000000007 /* Frameworks */,
+				A00000020000000000000006 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000020000000000000004 /* CDReaderBridge */ = {
+			isa = PBXGroup;
+			children = (
+				A00000030000000000000006 /* CDReaderBridge.h */,
+				A00000030000000000000005 /* CDReaderBridge.m */,
+			);
+			path = CDReaderBridge;
+			sourceTree = "<group>";
+		};
+		A00000020000000000000006 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000030000000000000001 /* SimpleDiscToFile.app */,
+				A00000030000000000000002 /* CDReaderBridge.framework */,
+				A00000030000000000000020 /* SimpleDiscToFileTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A00000020000000000000007 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A00000030000000000000008 /* IOKit.framework */,
+				A00000030000000000000009 /* CoreFoundation.framework */,
+				A0000003000000000000000A /* AudioToolbox.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A00000020000000000000008 /* Encoders */ = {
+			isa = PBXGroup;
+			children = (
+				A0000003000000000000000C /* AudioTrackEncoder.swift */,
+				A0000003000000000000000D /* WAVEncoder.swift */,
+				A0000003000000000000000E /* ALACEncoder.swift */,
+				A0000003000000000000000F /* FLACEncoder.swift */,
+				A00000030000000000000010 /* FLACSimpleEncoder.swift */,
+			);
+			path = Encoders;
+			sourceTree = "<group>";
+		};
+		A0000002000000000000000A /* SimpleDiscToFileTests */ = {
+			isa = PBXGroup;
+			children = (
+				A00000030000000000000021 /* CDReaderEngineTests.swift */,
+				A00000030000000000000022 /* DiscScanTests.swift */,
+				A00000030000000000000023 /* DriveLogTextTests.swift */,
+				A00000030000000000000024 /* EjectTests.swift */,
+				A00000030000000000000025 /* ExclusiveAccessTests.swift */,
+				A00000030000000000000026 /* FLACSimpleEncoderTests.swift */,
+				A00000030000000000000027 /* IndexFinderTests.swift */,
+				A00000030000000000000028 /* OpenDriveTests.swift */,
+				A00000030000000000000029 /* OpticalDriveTests.swift */,
+				A0000003000000000000002A /* PregapAnalysisTests.swift */,
+				A0000003000000000000002B /* PregapScanTests.swift */,
+				A0000003000000000000002C /* RipPlannerTests.swift */,
+				A0000003000000000000002D /* RipTests.swift */,
+			);
+			path = SimpleDiscToFileTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		C00000010000000000000001 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D00000010000000000000001 /* CDReaderBridge.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		B00000010000000000000001 /* SimpleDiscToFile */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E00000010000000000000002 /* Build configuration list for PBXNativeTarget "SimpleDiscToFile" */;
+			buildPhases = (
+				C00000020000000000000002 /* Sources */,
+				C00000030000000000000002 /* Frameworks */,
+				C00000040000000000000002 /* Resources */,
+				C00000050000000000000001 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B00000030000000000000001 /* PBXTargetDependency */,
+			);
+			name = SimpleDiscToFile;
+			productName = SimpleDiscToFile;
+			productReference = A00000030000000000000001 /* SimpleDiscToFile.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B00000010000000000000002 /* CDReaderBridge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E00000010000000000000003 /* Build configuration list for PBXNativeTarget "CDReaderBridge" */;
+			buildPhases = (
+				C00000010000000000000001 /* Headers */,
+				C00000020000000000000001 /* Sources */,
+				C00000030000000000000001 /* Frameworks */,
+				C00000040000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CDReaderBridge;
+			productName = CDReaderBridge;
+			productReference = A00000030000000000000002 /* CDReaderBridge.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		B00000010000000000000003 /* SimpleDiscToFileTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E00000010000000000000004 /* Build configuration list for PBXNativeTarget "SimpleDiscToFileTests" */;
+			buildPhases = (
+				C00000020000000000000003 /* Sources */,
+				C00000030000000000000003 /* Frameworks */,
+				C00000040000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B00000030000000000000002 /* PBXTargetDependency */,
+				B00000030000000000000003 /* PBXTargetDependency */,
+			);
+			name = SimpleDiscToFileTests;
+			productName = SimpleDiscToFileTests;
+			productReference = A00000030000000000000020 /* SimpleDiscToFileTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					B00000010000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					B00000010000000000000002 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					B00000010000000000000003 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = B00000010000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = E00000010000000000000001 /* Build configuration list for PBXProject "SimpleDiscToFile" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ja,
+				Base,
+			);
+			mainGroup = A00000020000000000000001;
+			productRefGroup = A00000020000000000000006 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B00000010000000000000001 /* SimpleDiscToFile */,
+				B00000010000000000000002 /* CDReaderBridge */,
+				B00000010000000000000003 /* SimpleDiscToFileTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C00000040000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C00000040000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D00000010000000000000012 /* Assets.xcassets in Resources */,
+				D00000010000000000000017 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C00000040000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C00000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D00000010000000000000002 /* CDReaderBridge.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C00000020000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D00000010000000000000005 /* SimpleDiscToFileApp.swift in Sources */,
+				D00000010000000000000006 /* CDReaderViewModel.swift in Sources */,
+				D00000010000000000000013 /* CDReaderEngine.swift in Sources */,
+				D00000010000000000000015 /* DriveLogText.swift in Sources */,
+				D00000010000000000000016 /* AppLanguage.swift in Sources */,
+				D0000001000000000000000D /* AudioTrackEncoder.swift in Sources */,
+				D0000001000000000000000E /* WAVEncoder.swift in Sources */,
+				D0000001000000000000000F /* ALACEncoder.swift in Sources */,
+				D00000010000000000000010 /* FLACEncoder.swift in Sources */,
+				D00000010000000000000011 /* FLACSimpleEncoder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C00000020000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D00000010000000000000021 /* CDReaderEngineTests.swift in Sources */,
+				D00000010000000000000022 /* DiscScanTests.swift in Sources */,
+				D00000010000000000000023 /* DriveLogTextTests.swift in Sources */,
+				D00000010000000000000024 /* EjectTests.swift in Sources */,
+				D00000010000000000000025 /* ExclusiveAccessTests.swift in Sources */,
+				D00000010000000000000026 /* FLACSimpleEncoderTests.swift in Sources */,
+				D00000010000000000000027 /* IndexFinderTests.swift in Sources */,
+				D00000010000000000000028 /* OpenDriveTests.swift in Sources */,
+				D00000010000000000000029 /* OpticalDriveTests.swift in Sources */,
+				D0000001000000000000002A /* PregapAnalysisTests.swift in Sources */,
+				D0000001000000000000002B /* PregapScanTests.swift in Sources */,
+				D0000001000000000000002C /* RipPlannerTests.swift in Sources */,
+				D0000001000000000000002D /* RipTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B00000030000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B00000010000000000000002 /* CDReaderBridge */;
+			targetProxy = B00000020000000000000001 /* PBXContainerItemProxy */;
+		};
+		B00000030000000000000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B00000010000000000000001 /* SimpleDiscToFile */;
+			targetProxy = B00000020000000000000002 /* PBXContainerItemProxy */;
+		};
+		B00000030000000000000003 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B00000010000000000000002 /* CDReaderBridge */;
+			targetProxy = B00000020000000000000003 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E00000020000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E00000020000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E00000020000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				AUTOMATION_APPLE_EVENTS = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = SimpleDiscToFile;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simpledisctofile.SimpleDiscToFile;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
+				RUNTIME_EXCEPTION_ALLOW_JIT = NO;
+				RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY = NO;
+				RUNTIME_EXCEPTION_DEBUGGING_TOOL = NO;
+				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
+				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		E00000020000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				AUTOMATION_APPLE_EVENTS = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = SimpleDiscToFile;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simpledisctofile.SimpleDiscToFile;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
+				RUNTIME_EXCEPTION_ALLOW_JIT = NO;
+				RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY = NO;
+				RUNTIME_EXCEPTION_DEBUGGING_TOOL = NO;
+				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
+				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		E00000020000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simpledisctofile.CDReaderBridge;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		E00000020000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simpledisctofile.CDReaderBridge;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		E00000020000000000000007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simpledisctofile.SimpleDiscToFileTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SimpleDiscToFile.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SimpleDiscToFile";
+			};
+			name = Debug;
+		};
+		E00000020000000000000008 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simpledisctofile.SimpleDiscToFileTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SimpleDiscToFile.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SimpleDiscToFile";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E00000010000000000000001 /* Build configuration list for PBXProject "SimpleDiscToFile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E00000020000000000000001 /* Debug */,
+				E00000020000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E00000010000000000000002 /* Build configuration list for PBXNativeTarget "SimpleDiscToFile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E00000020000000000000003 /* Debug */,
+				E00000020000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E00000010000000000000003 /* Build configuration list for PBXNativeTarget "CDReaderBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E00000020000000000000005 /* Debug */,
+				E00000020000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E00000010000000000000004 /* Build configuration list for PBXNativeTarget "SimpleDiscToFileTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E00000020000000000000007 /* Debug */,
+				E00000020000000000000008 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000010000000000000001 /* Project object */;
+}
